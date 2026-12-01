@@ -19,7 +19,16 @@
   <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
   <script>
     window.MathJax = {
+      {{ if .Params.xyjax -}}
+      loader: {
+        load: ['[custom]/xypic.js'],
+        paths: { custom: 'https://cdn.jsdelivr.net/gh/sonoisa/XyJax-v3@3.0.1/build' }
+      },
+      {{ end -}}
       tex: {
+        {{ if .Params.xyjax -}}
+        packages: { '[+]': ['xypic'] },
+        {{ end -}}
         inlineMath: [['$', '$'], ['\\(', '\\)']],
         displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true
