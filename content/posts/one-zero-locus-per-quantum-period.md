@@ -1,7 +1,6 @@
 +++
 title = "One zero locus per quantum period"
 date = 2026-12-07
-draft = true
 authors = ["Pieter Belmans", "Enrico Fatighenti"]
 description = "The type A census reaches ambient dimension 19, with seven apparently new quantum period sequences, one selected zero locus per period, and 100 new geometric descriptions."
 +++
